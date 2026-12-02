@@ -5,6 +5,11 @@ Source: AssetRipper export of Broken Arrow (Unity 2022.3) at
 
 All paths below are relative to `C:\Users\jinha\Desktop\Temp\BA\ExportedProject\` unless absolute.
 
+The 1.3.0 refresh used 3,590 selected texture exports and five Inter fonts from
+Unity 6000.3.24f1. Both officer records reuse existing art. The public weapon
+image for KH31P changed. The production browser check exercised card editing
+and PNG export after the refresh.
+
 > **Build 1.2.2.1 refresh:** selected UI textures and fonts were exported from
 > the installed Unity 6000.3.24f1 build using AssetRipper's HTTP API to
 > `C:/Users/jinha/Desktop/Temp/ba-refresh-20261118/ExportedProject`, preserving
