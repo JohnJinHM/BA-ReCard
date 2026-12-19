@@ -1,6 +1,6 @@
 # [BA-ReCard](https://johnjinhm.github.io/BA-ReCard/)
 
-**Game data 1.3.0** · 547 units across 24 tables and 16,829 rows. Includes the December weapon, ammunition and loadout changes.
+**Game data 1.5.0.1** · 550 units, 24 tables, 16,850 rows. Includes updated aim and reload times, proximity fuses and smoke durations.
 
 Reconstruct Broken Arrow's **unit info cards** — render a faithful card from
 unit data, support manual edits and image import, and export to PNG.

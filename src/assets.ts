@@ -60,8 +60,9 @@ export function flagUrl(name: string | null): string | null {
   return `${BASE}assets/flags/${enc(name)}.png`
 }
 
-// These DLC3 rows store bare names instead of exported directory paths.
+// These DLC rows store bare names instead of exported directory paths.
 const PORTRAIT_FIXES: Record<string, string> = {
+  CRRC: 'DLC4/CRRC/CRRC',
   TOS2_TOSOCHKA: 'DLC3/TOS2_TOSOCHKA/TOS2_TOSOCHKA',
   YAK130: 'DLC3/YAK130/YAK130',
   SHCHUKA: 'DLC3/SHCHUKA/SHCHUKA',

@@ -396,7 +396,7 @@
     "DeathPriority": 1,
     "ModelFileName": "US_MarineRaider_rifle",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -420,7 +420,7 @@
     "DeathPriority": 4,
     "ModelFileName": "US_MarineRaider_rifle2",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -428,7 +428,7 @@
     "DeathPriority": 4,
     "ModelFileName": "US_MarineRaider_rifle",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -436,7 +436,7 @@
     "DeathPriority": 4,
     "ModelFileName": "US_MarineRaider_rifle2",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -444,7 +444,7 @@
     "DeathPriority": 4,
     "ModelFileName": "US_MarineRaider_rifle",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -452,7 +452,7 @@
     "DeathPriority": 3,
     "ModelFileName": "US_MarineRaider_rifle",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -460,7 +460,7 @@
     "DeathPriority": 4,
     "ModelFileName": "US_MarineRaider_grenade",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -468,7 +468,7 @@
     "DeathPriority": 3,
     "ModelFileName": "US_MarineRaider_grenade",
     "PrimaryWeaponId": 67,
-    "SpecialWeaponId": 212,
+    "SpecialWeaponId": 1088,
     "UnitId": 70
   },
   {
@@ -6571,7 +6571,7 @@
     "Id": 1011,
     "DeathPriority": 0,
     "ModelFileName": "RU_Officer",
-    "PrimaryWeaponId": 74,
+    "PrimaryWeaponId": 0,
     "SpecialWeaponId": 0,
     "UnitId": 486
   },
@@ -9182,5 +9182,13 @@
     "PrimaryWeaponId": 1,
     "SpecialWeaponId": 0,
     "UnitId": 719
+  },
+  {
+    "Id": 1840,
+    "DeathPriority": 0,
+    "ModelFileName": "DLC3_SpetsnazVympel_Officer",
+    "PrimaryWeaponId": 29,
+    "SpecialWeaponId": 0,
+    "UnitId": 760
   }
 ]

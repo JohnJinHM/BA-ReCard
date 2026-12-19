@@ -9234,7 +9234,7 @@
   {
     "Id": 1980,
     "UnitId": 70,
-    "WeaponId": 212,
+    "WeaponId": 1088,
     "AmmunitionId": 130,
     "Order": 0,
     "Quantity": 1
@@ -19030,5 +19030,21 @@
     "AmmunitionId": 619,
     "Order": 0,
     "Quantity": 100
+  },
+  {
+    "Id": 4421,
+    "UnitId": 756,
+    "WeaponId": 507,
+    "AmmunitionId": 995,
+    "Order": 0,
+    "Quantity": 99
+  },
+  {
+    "Id": 4428,
+    "UnitId": 760,
+    "WeaponId": 29,
+    "AmmunitionId": 30,
+    "Order": 0,
+    "Quantity": 90
   }
 ]

@@ -3570,6 +3570,11 @@
     "ArmorId": 512
   },
   {
+    "Id": 1435,
+    "UnitId": 712,
+    "ArmorId": 518
+  },
+  {
     "Id": 1436,
     "UnitId": 713,
     "ArmorId": 246
@@ -3587,6 +3592,16 @@
   {
     "Id": 1450,
     "UnitId": 719,
+    "ArmorId": 323
+  },
+  {
+    "Id": 1492,
+    "UnitId": 756,
+    "ArmorId": 139
+  },
+  {
+    "Id": 1497,
+    "UnitId": 760,
     "ArmorId": 323
   }
 ]

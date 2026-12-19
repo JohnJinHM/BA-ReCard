@@ -9604,5 +9604,11 @@
     "UnitId": 710,
     "TurretId": 1419,
     "Order": 0
+  },
+  {
+    "Id": 2400,
+    "UnitId": 756,
+    "TurretId": 690,
+    "Order": 0
   }
 ]

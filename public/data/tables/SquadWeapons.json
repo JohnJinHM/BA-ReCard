@@ -1033,7 +1033,7 @@
   },
   {
     "Id": 386,
-    "WeaponId": 212,
+    "WeaponId": 1088,
     "Order": 0,
     "UnitId": 70
   },
@@ -4342,5 +4342,11 @@
     "WeaponId": 1,
     "Order": 0,
     "UnitId": 719
+  },
+  {
+    "Id": 1534,
+    "WeaponId": 29,
+    "Order": 0,
+    "UnitId": 760
   }
 ]

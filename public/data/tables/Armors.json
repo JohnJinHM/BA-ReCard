@@ -5120,6 +5120,22 @@
     "KinArmorTop": 0
   },
   {
+    "Id": 518,
+    "IsDefault": true,
+    "Name": "Armor CRRC Boat",
+    "ModelFileName": null,
+    "ArmorValue": 10,
+    "MaxHealthPoints": 6,
+    "HeatArmorFront": 0,
+    "HeatArmorRear": 0,
+    "HeatArmorSides": 0,
+    "HeatArmorTop": 0,
+    "KinArmorFront": 0,
+    "KinArmorRear": 0,
+    "KinArmorSides": 0,
+    "KinArmorTop": 0
+  },
+  {
     "Id": 519,
     "IsDefault": true,
     "Name": "Zombie Armor Swarm",

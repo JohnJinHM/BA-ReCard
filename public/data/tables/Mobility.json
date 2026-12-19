@@ -6430,5 +6430,29 @@
     "IsAfterburner": false,
     "AfterBurningLoiteringTime": 0.0,
     "FlyPresetId": 0
+  },
+  {
+    "FlyPreset": null,
+    "Id": 406,
+    "Name": "Ship CRRC",
+    "ModelFileName": null,
+    "IsDefault": true,
+    "IsAmphibious": true,
+    "IsAirDroppable": true,
+    "Weight": 0,
+    "HeavyLiftWeight": 0,
+    "TurnRate": 30.0,
+    "Acceleration": 10.0,
+    "MaxCrossCountrySpeed": 40.0,
+    "MaxSpeedRoad": 40.0,
+    "MaxSpeedReverse": 10.0,
+    "MaxSpeedWater": 40.0,
+    "Agility": 0.0,
+    "ClimbRate": 0.0,
+    "IsChangeAltitude": false,
+    "LoiteringTime": 0.0,
+    "IsAfterburner": false,
+    "AfterBurningLoiteringTime": 0.0,
+    "FlyPresetId": 0
   }
 ]
